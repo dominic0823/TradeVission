@@ -17,15 +17,15 @@ const CATEGORY_COLORS = {
 const DIFFICULTY_COLOR = { Beginner: '#00e676', Intermediate: '#f59e0b', Advanced: '#f43f5e' }
 
 const YOUTUBE_VIDEOS = {
-  sma: { id: 'oCRmblYjP5A', title: 'Moving Averages Explained Completely', channel: 'Rayner Teo' },
-  ema: { id: 'NlGeO-GAfgY', title: 'EMA vs SMA — Which is Better?', channel: 'Trading Rush' },
-  rsi: { id: '2YV9t3CpbdI', title: 'RSI Indicator Explained — Full Guide', channel: 'Rayner Teo' },
-  macd: { id: 'B_UmqC8-8IQ', title: 'MACD Indicator — Complete Strategy', channel: 'Trading Rush' },
-  bollinger: { id: 'zAmGRMV7_VE', title: 'Bollinger Bands — Full Tutorial', channel: 'Rayner Teo' },
-  fibonacci: { id: 'kKf1F2zyImM', title: 'Fibonacci Retracement Explained', channel: 'Rayner Teo' },
-  vwap: { id: 'pGFBQrDlSqM', title: 'VWAP Trading Strategy', channel: 'Trading Rush' },
-  stochastic: { id: 'rPJiMFLEPcg', title: 'Stochastic Oscillator — Full Guide', channel: 'Rayner Teo' },
-  atr: { id: '_K0zQdpnGb0', title: 'ATR Indicator — Stop Loss & Sizing', channel: 'Trading Rush' },
+  sma: { id: 'cSWC2WwbhHE', title: 'Moving Averages Explained Completely', channel: 'Rayner Teo' },
+  ema: { id: 'rtkBd9PXg9I', title: 'EMA vs SMA — Which is Better?', channel: 'Trading Rush' },
+  rsi: { id: 'UOPJbSLBoO8', title: 'RSI Indicator Explained — Full Guide', channel: 'Booming Bulls' },
+  macd: { id: 'B7jrlVeis6k', title: 'MACD Indicator — Complete Strategy', channel: 'Trading Rush' },
+  bollinger: { id: 'yBjk9r9igcQ', title: 'Bollinger Bands — Full Tutorial', channel: 'Trading Rush' },
+  fibonacci: { id: 'iL76k2A9ono', title: 'Fibonacci Retracement Explained', channel: 'TradingLab' },
+  vwap: { id: 'SeqVUNanFeY', title: 'VWAP Trading Strategy', channel: 'Tom Crown' },
+  stochastic: { id: 'vLbLZWi_Ypc', title: 'Stochastic Oscillator — Full Guide', channel: 'Data Trader' },
+  atr: { id: 'UgAXWT7NLKg', title: 'ATR Indicator — Stop Loss & Sizing', channel: 'Fortune Talks' },
 }
 
 const SVG_CHARTS = {
